@@ -45,7 +45,7 @@
 </section>
 
 <div id="dataError" class="error-banner" hidden>
-  데이터 파일을 불러오지 못했습니다. 페이지를 새로고침해 주세요. (index.html, style.css, app.js, data/*.data.js 파일이 같은 폴더 구조로 있어야 합니다.)
+  자료 일부를 불러오지 못했습니다. 페이지를 새로고침해 주세요. 그래도 안 되면 잠시 뒤에 다시 열어 주세요. 불러온 자료만으로 되는 탭은 그대로 쓰실 수 있습니다.
 </div>
 
 <nav class="tabs" id="tabs">
@@ -56,6 +56,7 @@
 <!-- ===================== TIER 1 ===================== -->
 <section id="tier1" class="tab-panel active">
   <h2>내 업종으로 확인 (고시 종목기준)</h2>
+  <p class="unavailable" id="tier1Unavailable" hidden></p>
   <p class="hint">
     <strong>업종 이름이나 업종코드를 넣습니다.</strong>(건물명·지역명은 ②번 탭입니다.)<br>
     업종 키워드(예: 백화점) 또는 6자리 업종코드로 검색하십시오.
@@ -97,12 +98,14 @@
 <!-- ===================== TIER 2 ===================== -->
 <section id="tier2" class="tab-panel">
   <h2>내 사업장 위치로 확인 (고시 지역기준)</h2>
+  <p class="unavailable" id="tier2Unavailable" hidden></p>
   <p class="hint">
     <strong>건물명이나 동 이름을 넣습니다.</strong>(업종은 ①번 탭입니다.)<br>
     지역기준은 <a href="https://hometax.go.kr" target="_blank" rel="noopener">별표 4</a> 원문에 나열된
     건물·구역 단위로 정해져 있습니다. 건물명·지역명으로 검색하거나, 관할 지방국세청 → 세무서 순으로 찾아보십시오.
   </p>
 
+  <div id="tier2Controls">
   <div class="myCodeWrap">
     <label for="myCodeInput">내 업종코드(선택, 6자리) — 지역별 제외 업종 대조용</label>
     <input type="text" id="myCodeInput" placeholder="예: 525911">
@@ -110,7 +113,7 @@
 
   <div class="tier2-mode">
     <button type="button" class="mode-btn active" data-mode="name">건물명·지역명 검색</button>
-    <button type="button" class="mode-btn" data-mode="office">세무서 드릴다운</button>
+    <button type="button" class="mode-btn" data-mode="office">세무서로 찾기</button>
   </div>
 
   <form id="tier2NameForm" class="search-form">
@@ -128,6 +131,7 @@
     <select id="taxOfficeSelect" disabled>
       <option value="">지방국세청을 먼저 선택하십시오</option>
     </select>
+  </div>
   </div>
 
   <div id="tier2Result" class="result-area" aria-live="polite"></div>
@@ -154,8 +158,8 @@
   <details>
     <summary>이 도구가 다루지 않는 기준</summary>
     <p>
-      부동산임대업기준(제3조)과 과세유흥장소기준(제2조)에 대한 배제 데이터는 존재하지만, 이번 MVP 범위 밖으로
-      이 도구에서 판정하지 않습니다. 해당 업종을 영위하신다면 관할 세무서에 별도로 확인하십시오.
+      부동산임대업기준(제3조)과 과세유흥장소기준(제2조)에 대한 배제 데이터는 존재하지만,
+      이 도구에서는 판정하지 않습니다. 해당 업종을 영위하신다면 관할 세무서에 별도로 확인하십시오.
     </p>
   </details>
 
