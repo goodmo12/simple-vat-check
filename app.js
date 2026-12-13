@@ -118,10 +118,45 @@
   // 결과가 시작되는 곳으로 화면을 옮기고 초점을 둔다(휴대폰에서는 결과가 첫 화면 아래라 검색해도 아무 일 없는 듯 보임).
   // keepFocus(+anchor): 키보드로 목록을 훑는 중 — 초점은 두던 곳(anchor)에 두고, 화면은 결과 제목이 보일 만큼만 옮긴다.
   //   anchor(세무서 목록)가 화면 밖으로 나가지 않는 범위에서만 스크롤한다(결과가 목록 바로 아래라 대개 옮길 필요도 없음).
+  // 안드로이드 크롬(108+)은 키보드가 닫힐 때 보이는 창을 다시 맞추며 스크롤을 되돌린다(키보드는 visualViewport만 줄임).
+  //   ※ 추정 — 실기기 재현 안 됨, 지휘자 폰에서 첫 누름 실패 관찰(12-13). 헤드리스 시험은 흉내(tests/e2e-keyboard.mjs)로만 본다.
+  // 그래서 키보드가 열려 있던 검색은 입력칸 초점을 풀고, 창이 키보드 없는 크기로 돌아와 잠잠해진 뒤에 옮긴다.
+  //   키보드가 없던 검색은 바로 옮기고, 잠시 뒤 한 번 더 확인한다(그 사이 되돌려졌으면 다시 옮김).
+  var KB_OPEN_MIN_PX = 120;      // 보이는 창(확대 보정)이 이만큼 이상 줄었으면 키보드가 열린 것(주소창 변화는 이보다 훨씬 작고 휴대폰 키보드는 보통 250px 이상 — 추정, 실기기 값 아님)
+  var KB_QUIET_MS = 120;         // 닫힘 크기가 된 뒤 resize가 이만큼 잠잠하면 끝난 것으로 본다(닫히는 동안 resize가 여러 번 오고, 스크롤 되돌림이 resize 뒤에 올 수 있음 — 추정)
+  var KB_WAIT_MAX_MS = 1000;     // 느린 키보드 대비 상한 — 여기까지 가는 것은 닫힘 신호가 안 오는 오판일 때뿐이다
+  var KB_RECHECK_MS = 300;       // 키보드가 없던 검색을 바로 옮긴 뒤 다시 확인하는 시점
+  var USER_EVENTS = ["wheel", "touchstart", "pointerdown", "keydown"]; // 기다리는 동안 사용자가 직접 손댔다는 신호(브라우저의 스크롤 되돌림은 이 이벤트를 내지 않음)
+  var scrollSeq = 0;             // 마지막 showResult 호출만 유효하게 하는 번호(연달아 검색해도 앞 대기가 뒤 결과를 망치지 않게)
+  function kbIsOpen(vv) { return window.innerHeight - vv.height * vv.scale > KB_OPEN_MIN_PX; } // vv.scale: 핀치 확대로 줄어든 높이를 키보드로 오판하지 않게
   function showResult(out, keepFocus, anchor) {
     var first = out.firstElementChild;
     if (!first) return;
+    var seq = ++scrollSeq;
     first.setAttribute("tabindex", "-1");
+    var vv = window.visualViewport;
+    if (!keepFocus && vv) {
+      var wasOpen = kbIsOpen(vv), quiet = 0, cap = 0, done = false, touched = false;
+      var onUser = function () { touched = true; }; // 검색을 누른 그 탭은 이미 지나갔다(결과를 그린 뒤 여기서 붙임)
+      var finish = function () {
+        if (done) return; done = true;
+        vv.removeEventListener("resize", onResize); clearTimeout(quiet); clearTimeout(cap);
+        USER_EVENTS.forEach(function (n) { window.removeEventListener(n, onUser, true); });
+        if (!touched && seq === scrollSeq) requestAnimationFrame(function () { if (seq === scrollSeq) scrollToResult(first); }); // 사용자가 손댔으면 화면·초점을 뺏지 않는다
+      };
+      USER_EVENTS.forEach(function (n) { window.addEventListener(n, onUser, { capture: true, passive: true }); });
+      var onResize = function () { clearTimeout(quiet); if (!kbIsOpen(vv)) quiet = setTimeout(finish, KB_QUIET_MS); };
+      if (wasOpen) {
+        var ae = document.activeElement;
+        if (ae && (ae.tagName === "INPUT" || ae.tagName === "TEXTAREA")) ae.blur();
+      } else {
+        scrollToResult(first);
+        quiet = setTimeout(finish, KB_RECHECK_MS);
+      }
+      vv.addEventListener("resize", onResize);
+      cap = setTimeout(finish, KB_WAIT_MAX_MS);
+      return;
+    }
     var top = first.getBoundingClientRect().top;
     if (keepFocus) {
       if (top >= 0 && top < window.innerHeight - 60) return; // 이미 보임
@@ -130,6 +165,10 @@
       if (delta > 0) window.scrollBy(0, delta);
       return;
     }
+    scrollToResult(first);
+  }
+  function scrollToResult(first) {
+    var top = first.getBoundingClientRect().top;
     if (top < 0 || top > window.innerHeight * 0.4) first.scrollIntoView({ block: "start" });
     try { first.focus({ preventScroll: true }); } catch (err) { first.focus(); }
   }
