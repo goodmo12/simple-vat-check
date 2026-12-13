@@ -125,7 +125,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -152,7 +153,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -234,7 +236,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -257,7 +260,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -280,7 +284,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -303,7 +308,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -326,7 +332,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -349,7 +356,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -372,7 +380,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -397,7 +406,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -460,7 +470,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -483,7 +494,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -506,7 +518,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -529,7 +542,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -552,7 +566,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -575,7 +590,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -744,7 +760,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "서울지방국세청",
@@ -767,7 +785,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "서울지방국세청",
@@ -792,7 +812,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "서울지방국세청",
@@ -815,7 +837,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -843,7 +866,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -1083,7 +1107,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -1335,7 +1360,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -1358,7 +1384,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -1381,7 +1408,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -1404,7 +1432,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -1491,7 +1520,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -1784,7 +1814,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -1816,7 +1847,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -1839,7 +1871,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -1965,7 +1998,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -1990,7 +2024,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -2103,7 +2138,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -2126,7 +2162,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -2519,7 +2556,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "서울지방국세청",
@@ -2542,7 +2581,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "서울지방국세청",
@@ -2591,7 +2632,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "서울지방국세청",
@@ -2617,7 +2660,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "서울지방국세청",
@@ -2650,7 +2695,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "서울지방국세청",
@@ -2720,7 +2767,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -2743,7 +2791,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -2805,7 +2854,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -3136,7 +3186,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -3161,7 +3212,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -3192,7 +3244,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -3303,7 +3356,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -3326,7 +3380,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -3351,7 +3406,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -3453,7 +3509,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -3476,7 +3533,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "서울지방국세청",
@@ -3499,7 +3558,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "서울지방국세청",
@@ -3641,7 +3702,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -3687,7 +3749,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -3794,7 +3857,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -3875,7 +3939,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -3898,7 +3963,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -3921,7 +3987,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -3944,7 +4011,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -3967,7 +4035,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -4219,7 +4288,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -4242,7 +4312,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -4265,7 +4336,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -4288,7 +4360,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -4369,7 +4442,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -4392,7 +4466,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -4635,7 +4710,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -4660,7 +4736,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -4697,7 +4774,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -4722,7 +4800,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -4769,7 +4848,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -4793,7 +4873,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -4822,7 +4903,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -4928,7 +5010,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -4955,7 +5038,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -4991,7 +5075,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -5022,7 +5107,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -5445,7 +5531,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -5484,7 +5571,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -5519,7 +5607,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -5620,7 +5709,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -5643,7 +5733,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -5668,7 +5759,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -5753,7 +5845,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -5776,7 +5869,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -5799,7 +5893,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -5824,7 +5919,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -5847,7 +5943,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -5955,7 +6052,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -6068,7 +6166,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -6205,7 +6304,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -6364,7 +6464,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -6855,7 +6956,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -6878,7 +6980,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -6926,7 +7029,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "서울지방국세청",
@@ -6949,7 +7054,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "서울지방국세청",
@@ -6994,7 +7101,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -7023,7 +7131,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -7046,7 +7155,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -7109,7 +7219,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -7150,7 +7261,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -7197,7 +7309,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -7221,7 +7334,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "서울지방국세청",
@@ -7522,7 +7636,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -7551,7 +7666,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -7580,7 +7696,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "중부지방국세청",
@@ -7816,7 +7934,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -7845,7 +7964,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -7892,7 +8012,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -7916,7 +8037,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -7975,7 +8097,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -8230,7 +8353,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -8265,7 +8389,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -8318,7 +8443,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -8343,7 +8469,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -8367,7 +8494,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -8391,7 +8519,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "중부지방국세청",
@@ -8448,7 +8578,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "중부지방국세청",
@@ -8471,7 +8603,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "중부지방국세청",
@@ -8500,7 +8634,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -8557,7 +8692,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -8626,7 +8762,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -8669,7 +8806,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -8724,7 +8862,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -8749,7 +8888,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "중부지방국세청",
@@ -8796,7 +8937,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "중부지방국세청",
@@ -8819,7 +8962,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "중부지방국세청",
@@ -8868,7 +9013,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "66㎡이상"
   },
   {
     "regional_office": "중부지방국세청",
@@ -8891,7 +9038,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "66㎡이상"
   },
   {
     "regional_office": "중부지방국세청",
@@ -8916,7 +9065,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "중부지방국세청",
@@ -8941,7 +9092,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "중부지방국세청",
@@ -8994,7 +9147,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -9017,7 +9171,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -9050,7 +9205,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -9099,7 +9255,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -9180,7 +9337,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "중부지방국세청",
@@ -9210,7 +9369,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -9234,7 +9394,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -9261,7 +9422,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -9286,7 +9448,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -9319,7 +9482,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -9376,7 +9540,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "16㎡이상"
   },
   {
     "regional_office": "중부지방국세청",
@@ -9443,7 +9609,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "16㎡이상"
   },
   {
     "regional_office": "중부지방국세청",
@@ -9605,7 +9773,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "중부지방국세청",
@@ -9640,7 +9810,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "중부지방국세청",
@@ -9663,7 +9835,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "중부지방국세청",
@@ -9686,7 +9860,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "중부지방국세청",
@@ -9711,7 +9887,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "16㎡이상"
   },
   {
     "regional_office": "중부지방국세청",
@@ -9735,7 +9913,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -9881,7 +10060,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "중부지방국세청",
@@ -9908,7 +10089,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "중부지방국세청",
@@ -9947,7 +10130,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "중부지방국세청",
@@ -9982,7 +10167,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "중부지방국세청",
@@ -10007,7 +10194,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "중부지방국세청",
@@ -10035,7 +10224,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "중부지방국세청",
@@ -10061,7 +10252,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "중부지방국세청",
@@ -10084,7 +10277,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -10111,7 +10305,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -10165,7 +10360,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -10190,7 +10386,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -10225,7 +10422,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -10250,7 +10448,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -10275,7 +10474,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "중부지방국세청",
@@ -10299,7 +10500,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -10362,7 +10564,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "중부지방국세청",
@@ -10387,7 +10591,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "중부지방국세청",
@@ -10418,7 +10624,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -10441,7 +10648,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -10612,7 +10820,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -10667,7 +10876,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -10690,7 +10900,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -10716,7 +10927,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "중부지방국세청",
@@ -10762,7 +10975,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -10815,7 +11029,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "66㎡이상"
   },
   {
     "regional_office": "중부지방국세청",
@@ -10838,7 +11054,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -10867,7 +11084,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -10890,7 +11108,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -10942,7 +11161,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -10967,7 +11187,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "중부지방국세청",
@@ -11012,7 +11234,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "중부지방국세청",
@@ -11060,7 +11284,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "중부지방국세청",
@@ -11083,7 +11309,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -11108,7 +11335,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -11132,7 +11360,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "중부지방국세청",
@@ -11156,7 +11386,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "중부지방국세청",
@@ -11269,7 +11501,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "66㎡이상"
   },
   {
     "regional_office": "중부지방국세청",
@@ -11350,7 +11584,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -11374,7 +11609,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -11397,7 +11633,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -11420,7 +11657,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -11979,7 +12217,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "중부지방국세청",
@@ -12131,7 +12370,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "인천지방국세청",
@@ -12189,7 +12430,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "인천지방국세청",
@@ -12214,7 +12456,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "인천지방국세청",
@@ -12637,7 +12880,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "인천지방국세청",
@@ -12754,7 +12998,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "인천지방국세청",
@@ -12783,7 +13028,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "인천지방국세청",
@@ -12806,7 +13052,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "인천지방국세청",
@@ -12835,7 +13083,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "인천지방국세청",
@@ -12894,7 +13143,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "인천지방국세청",
@@ -13046,7 +13297,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "인천지방국세청",
@@ -13069,7 +13321,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "인천지방국세청",
@@ -13181,7 +13434,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "인천지방국세청",
@@ -13208,7 +13462,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "인천지방국세청",
@@ -13235,7 +13490,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "인천지방국세청",
@@ -13391,7 +13647,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "인천지방국세청",
@@ -13420,7 +13678,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "인천지방국세청",
@@ -13445,7 +13705,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "인천지방국세청",
@@ -13502,7 +13764,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "인천지방국세청",
@@ -13572,7 +13836,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "인천지방국세청",
@@ -13597,7 +13863,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "인천지방국세청",
@@ -13622,7 +13890,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "인천지방국세청",
@@ -13647,7 +13916,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "인천지방국세청",
@@ -13683,7 +13954,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "인천지방국세청",
@@ -13706,7 +13978,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "인천지방국세청",
@@ -13737,7 +14011,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "인천지방국세청",
@@ -13772,7 +14048,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "인천지방국세청",
@@ -13809,7 +14086,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "인천지방국세청",
@@ -13833,7 +14112,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "인천지방국세청",
@@ -13856,7 +14137,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "인천지방국세청",
@@ -14087,7 +14369,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "인천지방국세청",
@@ -14120,7 +14403,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "인천지방국세청",
@@ -14169,7 +14453,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "66㎡이상"
   },
   {
     "regional_office": "인천지방국세청",
@@ -14192,7 +14478,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "인천지방국세청",
@@ -14217,7 +14504,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "인천지방국세청",
@@ -14244,7 +14533,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "인천지방국세청",
@@ -14269,7 +14560,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "66㎡이상"
   },
   {
     "regional_office": "인천지방국세청",
@@ -14294,7 +14587,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "66㎡이상"
   },
   {
     "regional_office": "인천지방국세청",
@@ -14324,7 +14619,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "66㎡이상"
   },
   {
     "regional_office": "인천지방국세청",
@@ -14351,7 +14648,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "66㎡이상"
   },
   {
     "regional_office": "인천지방국세청",
@@ -14377,7 +14676,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "66㎡이상"
   },
   {
     "regional_office": "인천지방국세청",
@@ -14406,7 +14707,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "인천지방국세청",
@@ -14438,7 +14740,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "100㎡이상"
   },
   {
     "regional_office": "인천지방국세청",
@@ -14471,7 +14775,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "100㎡이상"
   },
   {
     "regional_office": "인천지방국세청",
@@ -14506,7 +14812,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "100㎡이상"
   },
   {
     "regional_office": "인천지방국세청",
@@ -14537,7 +14845,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "66㎡이상"
   },
   {
     "regional_office": "인천지방국세청",
@@ -14562,7 +14872,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "66㎡이상"
   },
   {
     "regional_office": "인천지방국세청",
@@ -14596,7 +14908,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "66㎡이상"
   },
   {
     "regional_office": "인천지방국세청",
@@ -14639,7 +14953,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "66㎡이상"
   },
   {
     "regional_office": "인천지방국세청",
@@ -14663,7 +14979,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "인천지방국세청",
@@ -14794,7 +15111,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "광주지방국세청",
@@ -14817,7 +15135,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "대구지방국세청",
@@ -15018,7 +15337,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "대구지방국세청",
@@ -16527,7 +16847,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "대구지방국세청",
@@ -17019,7 +17340,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "대구지방국세청",
@@ -17228,7 +17550,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "부산지방국세청",
@@ -17263,7 +17586,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "부산지방국세청",
@@ -17286,7 +17610,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "부산지방국세청",
@@ -17309,7 +17634,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "부산지방국세청",
@@ -17340,7 +17666,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "부산지방국세청",
@@ -17394,7 +17721,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "부산지방국세청",
@@ -17427,7 +17755,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "부산지방국세청",
@@ -17450,7 +17779,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "부산지방국세청",
@@ -17477,7 +17807,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "부산지방국세청",
@@ -17505,7 +17836,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "부산지방국세청",
@@ -17534,7 +17867,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "66㎡이상"
   },
   {
     "regional_office": "부산지방국세청",
@@ -17558,7 +17893,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "부산지방국세청",
@@ -17858,7 +18195,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "부산지방국세청",
@@ -17883,7 +18221,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "부산지방국세청",
@@ -17908,7 +18247,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "부산지방국세청",
@@ -17931,7 +18271,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "100㎡이상"
   },
   {
     "regional_office": "부산지방국세청",
@@ -17954,7 +18296,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "100㎡이상"
   },
   {
     "regional_office": "부산지방국세청",
@@ -17977,7 +18321,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "부산지방국세청",
@@ -18008,7 +18354,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "부산지방국세청",
@@ -18034,7 +18382,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "부산지방국세청",
@@ -18057,7 +18407,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "부산지방국세청",
@@ -18080,7 +18431,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "부산지방국세청",
@@ -18107,7 +18459,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "부산지방국세청",
@@ -18160,7 +18514,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "부산지방국세청",
@@ -18184,7 +18539,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "부산지방국세청",
@@ -18212,7 +18568,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "16.5㎡이상"
   },
   {
     "regional_office": "부산지방국세청",
@@ -18238,7 +18596,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "부산지방국세청",
@@ -18262,7 +18622,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "부산지방국세청",
@@ -18288,7 +18650,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "부산지방국세청",
@@ -18320,7 +18684,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "부산지방국세청",
@@ -18349,7 +18715,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "부산지방국세청",
@@ -18376,7 +18744,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "부산지방국세청",
@@ -18401,7 +18771,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "부산지방국세청",
@@ -18428,7 +18799,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "부산지방국세청",
@@ -18489,7 +18861,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "부산지방국세청",
@@ -18513,7 +18887,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "부산지방국세청",
@@ -18578,7 +18954,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "부산지방국세청",
@@ -18601,7 +18979,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "부산지방국세청",
@@ -18624,7 +19003,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "부산지방국세청",
@@ -18648,7 +19029,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "부산지방국세청",
@@ -18675,7 +19057,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "부산지방국세청",
@@ -18730,7 +19114,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "부산지방국세청",
@@ -18757,7 +19142,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "부산지방국세청",
@@ -18805,7 +19191,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "부산지방국세청",
@@ -18828,7 +19215,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "부산지방국세청",
@@ -18851,7 +19240,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "부산지방국세청",
@@ -19030,7 +19420,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "부산지방국세청",
@@ -19055,7 +19446,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "부산지방국세청",
@@ -19080,7 +19472,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "부산지방국세청",
@@ -19130,7 +19523,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "부산지방국세청",
@@ -19156,7 +19550,9 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all_if_area",
+    "scope_all_area": "33㎡이상"
   },
   {
     "regional_office": "부산지방국세청",
@@ -19232,7 +19628,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "부산지방국세청",
@@ -19295,7 +19692,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "부산지방국세청",
@@ -19318,7 +19716,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "부산지방국세청",
@@ -19482,7 +19881,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "부산지방국세청",
@@ -19563,7 +19963,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "부산지방국세청",
@@ -19588,7 +19989,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "부산지방국세청",
@@ -19611,7 +20013,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "부산지방국세청",
@@ -19646,7 +20049,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "부산지방국세청",
@@ -19797,7 +20201,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "부산지방국세청",
@@ -19826,7 +20231,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "부산지방국세청",
@@ -19855,7 +20261,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "부산지방국세청",
@@ -19882,7 +20289,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "부산지방국세청",
@@ -19911,7 +20319,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "부산지방국세청",
@@ -19940,7 +20349,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "부산지방국세청",
@@ -20019,7 +20429,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "부산지방국세청",
@@ -20042,7 +20453,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "부산지방국세청",
@@ -20065,7 +20477,8 @@ window.TF_JIYEOK = [
     "excluded_codes": [],
     "included_codes": [],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_all": "all"
   },
   {
     "regional_office": "부산지방국세청",

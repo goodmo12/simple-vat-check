@@ -201,6 +201,7 @@
         '"' + esc(query.trim()) + '" 은(는) <strong>배제업종 목록(127건)</strong>에서 찾을 수 없습니다.<br>' +
         '이는 "그런 업종이 없다"는 뜻이 아니라 <strong>이 목록에 없다</strong>는 뜻입니다. ' +
         '정확한 업종·업태·코드는 <a href="https://hometax.go.kr" target="_blank" rel="noopener">홈택스 업종코드 조회</a>에서 확인하십시오.<br>' +
+        '법령(부가가치세법 시행령)으로 따로 간이과세에서 배제되는 업종은 이 도구가 확인하지 않습니다. 이 목록에 없더라도 간이과세가 가능하다는 뜻이 아니니, 관할 세무서에 확인하십시오.<br>' +
         "혹시 건물명·지역명을 찾으시나요? ②번 탭에서 검색하십시오." +
         "</div>"
       ));
@@ -456,8 +457,26 @@
       var polarity = row.scope_code_polarity;
       if (polarity === "unknown") {
         // 코드 목록의 의미(포함 vs 배제)를 자동으로 판별하지 못한 행 — 추측해서 보여주지 않는다.
-        html +=
-          '<p class="caution">적용범위의 업종 조건을 자동 판별하지 못했습니다. 위 적용범위 원문을 직접 확인하십시오.</p>';
+        // 원문이 '전사업자'뿐이거나 '면적 조건 하나 + 전사업자'뿐인 행은 extract.py 가 표지(scope_all)를 달아 둔다.
+        // 면적 입력값으로 새로 판정하지 않고 글만 보인다. 표지 없는 행·빈칸 행은 아래 글.
+        var quoted = String(row.scope_raw || "").replace(/^[\s◦○․·‧∙•ㆍ-]+/, "").replace(/^[oO]\s+/, "").replace(/\s+/g, " ").trim();
+        var areaM = row.scope_all_area ? /^(\d+(?:\.\d+)?)㎡(이상|초과|미만|이하)$/.exec(row.scope_all_area) : null;
+        if (row.scope_all === "all") {
+          html +=
+            '<p class="caution">이 곳은 고시 원문에 「전사업자」(이 소재지의 모든 사업자)라고만 적혀 있어, ' +
+            "업종과 상관없이 지역기준 간이과세 배제 대상에 해당할 수 있습니다. 관할 세무서에 확인해 보십시오.</p>";
+        } else if (row.scope_all === "all_if_area" && areaM) {
+          html +=
+            '<p class="caution">이 곳은 고시 원문에 「' + esc(quoted) + "」라고 적혀 있어, " +
+            "사업장 면적(공용면적 포함)이 " + esc(areaM[1]) + "㎡ " + esc(areaM[2]) + "이면 업종과 상관없이 지역기준 간이과세 배제 대상에 해당할 수 있습니다. " +
+            "관할 세무서에 확인해 보십시오.</p>";
+        } else if (!quoted) {
+          html +=
+            '<p class="caution">원문에 이 곳의 적용범위가 비어 있습니다. 배제 대상인지 관할 세무서에 확인해 보십시오.</p>';
+        } else {
+          html +=
+            '<p class="caution">적용범위의 업종 조건을 자동 판별하지 못했습니다. 위 적용범위 원문을 직접 확인하십시오.</p>';
+        }
       } else {
         var isExclude = polarity === "exclude";
         var hasCond = row.has_area_condition || row.has_rent_condition;
