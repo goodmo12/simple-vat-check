@@ -58,8 +58,8 @@ window.TF_META = {
     "jiyeok_rows": 647,
     "jiyeok_tax_offices": 91,
     "jiyeok_scope_polarity": {
-      "exclude": 159,
-      "include": 40,
+      "exclude": 157,
+      "include": 42,
       "unknown": 448
     },
     "jiyeok_unresolved_tables_table_level": 0,

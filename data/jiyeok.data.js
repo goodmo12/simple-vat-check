@@ -4132,8 +4132,9 @@ window.TF_JIYEOK = [
     "search_key": "광진구청일대○구의1동221,242,243,246,252,257부번포함지역",
     "has_area_condition": true,
     "has_rent_condition": false,
-    "scope_code_polarity": "exclude",
-    "excluded_codes": [
+    "scope_code_polarity": "include",
+    "excluded_codes": [],
+    "included_codes": [
       "552123",
       "552205",
       "552208",
@@ -4147,12 +4148,12 @@ window.TF_JIYEOK = [
       "924903",
       "924910"
     ],
-    "included_codes": [],
     "code_ranges": [
       "552101～552109",
       "552114∼552118"
     ],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_area_proviso": "사업장 면적 16㎡ 미만"
   },
   {
     "regional_office": "서울지방국세청",
@@ -4174,8 +4175,9 @@ window.TF_JIYEOK = [
     "search_key": "성수역부근○성수2가3동289,299,300부번포함지역",
     "has_area_condition": true,
     "has_rent_condition": false,
-    "scope_code_polarity": "exclude",
-    "excluded_codes": [
+    "scope_code_polarity": "include",
+    "excluded_codes": [],
+    "included_codes": [
       "552123",
       "552205",
       "552208",
@@ -4189,12 +4191,12 @@ window.TF_JIYEOK = [
       "924903",
       "924910"
     ],
-    "included_codes": [],
     "code_ranges": [
       "552101～552109",
       "552114∼552118"
     ],
-    "codes_partial": false
+    "codes_partial": false,
+    "scope_area_proviso": "사업장 면적 16㎡ 미만"
   },
   {
     "regional_office": "서울지방국세청",
@@ -10521,7 +10523,10 @@ window.TF_JIYEOK = [
       "930902"
     ],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": true,
+    "scope_uncoded_targets": [
+      "숙박업 전사업자"
+    ]
   },
   {
     "regional_office": "중부지방국세청",
@@ -12860,7 +12865,11 @@ window.TF_JIYEOK = [
       "552123"
     ],
     "code_ranges": [],
-    "codes_partial": false
+    "codes_partial": true,
+    "scope_uncoded_targets": [
+      "소매업자",
+      "기타업종 사업자 전사업자"
+    ]
   },
   {
     "regional_office": "인천지방국세청",
@@ -18693,7 +18702,10 @@ window.TF_JIYEOK = [
     "code_ranges": [
       "552101∼552309"
     ],
-    "codes_partial": false
+    "codes_partial": true,
+    "scope_uncoded_targets": [
+      "소매업 중 사업장 면적 40㎡이상 전사업자"
+    ]
   },
   {
     "regional_office": "부산지방국세청",

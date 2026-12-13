@@ -460,18 +460,11 @@
           '<p class="caution">적용범위의 업종 조건을 자동 판별하지 못했습니다. 위 적용범위 원문을 직접 확인하십시오.</p>';
       } else {
         var isExclude = polarity === "exclude";
+        var hasCond = row.has_area_condition || row.has_rent_condition;
         var codeList = isExclude ? row.excluded_codes : row.included_codes;
-        var listLabel = isExclude ? "이 지역 적용범위에서 제외되는 업종코드" : "이 지역에서 배제 대상이 되는 업종코드";
-
-        if (codeList && codeList.length) {
-          html += "<p><strong>" + listLabel + "</strong>: " + codeList.map(esc).join(", ") + "</p>";
-        }
-        if (row.codes_partial) {
-          html += '<p class="caution">이 목록은 완전하지 않을 수 있습니다. 원문을 함께 확인하십시오.</p>';
-        }
-        if (row.code_ranges && row.code_ranges.length) {
-          html += "<p><strong>범위로 지정된 코드</strong>: " + row.code_ranges.map(esc).join(", ") + "</p>";
-        }
+        var listLabel = isExclude
+          ? (hasCond ? "배제에서 빠지는 업종코드(원문 기준, 면적·월세 조건이 붙을 수 있음)" : "이 지역 적용범위에서 제외되는 업종코드")
+          : "이 지역에서 배제 대상이 되는 업종코드";
 
         // 범위 표기(예: "552101∼552104")를 개별 코드로 전개하지 않고, 사용자가 입력한 코드가
         // 그 범위 안에 드는지만 참고용으로 판정한다. 구분자는 여러 종류가 관측된다(∼ ～ 〜).
@@ -493,13 +486,64 @@
           });
         }
 
+        // include 인데 머리글 괄호가 "면적이 작으면 빠진다"고 말하는 행(성동 「아래 종목 전사업자 (다만, 16㎡미만 제외)」).
+        // 숫자는 extract.py 가 그 괄호에서만 뽑는다. 못 뽑았으면 빈 글 → 숫자 없이 원문 괄호를 보라고 한다.
+        var hasProviso = !isExclude && typeof row.scope_area_proviso === "string";
+        var provisoText = row.scope_area_proviso
+          ? "다만 원문은 " + esc(row.scope_area_proviso) + "이면 빠진다고 적고 있습니다."
+          : "다만 면적이 작으면 빠질 수 있으니 위 원문의 괄호 단서를 확인하십시오.";
+
+        // exclude 행: 원문에 나오는 면적·월세 숫자 가운데 "빠지는 쪽"일 수 있는 것(이하·미만 등)만 모은다.
+        // 「이상·초과」는 머리글의 배제 대상 쪽 조건이라 뺀다. 어느 업종 숫자인지는 가르지 않는다(원문이 자유 서술).
+        var condSeen = {};
+        var condList = (String(row.scope_raw || "").replace(/\s+/g, " ")
+          .match(/\d+(?:\.\d+)?\s*㎡\s*(?:이하|이상|미만|초과)?|월세\s*\d+(?:\.\d+)?\s*만\s*원\s*(?:이하|이상|미만|초과)?/g) || [])
+          .filter(function (c) {
+            if (/(이상|초과)$/.test(c)) return false;
+            var k = c.replace(/\s/g, ""); if (condSeen[k]) return false; condSeen[k] = 1; return true;
+          });
+        var condText = condList.length
+          ? " 이 행 원문에 나오는 면적·월세 숫자(다른 업종 것이 섞여 있을 수 있음): " + condList.map(esc).join(", ") + "."
+          : "";
+
+        if (codeList && codeList.length) {
+          html += "<p><strong>" + listLabel + "</strong>: " + codeList.map(esc).join(", ") + "</p>";
+        }
+        if (row.codes_partial && isExclude) {
+          html += '<p class="caution">이 목록은 완전하지 않을 수 있습니다. 원문을 함께 확인하십시오.</p>';
+        }
+        if (row.code_ranges && row.code_ranges.length) {
+          html += "<p><strong>범위로 지정된 코드</strong>: " + row.code_ranges.map(esc).join(", ") + "</p>";
+        }
+        if (row.codes_partial && !isExclude) {
+          // 대상 목록이 원문 대상의 일부뿐일 수 있는 행(코드 없이 업종 이름만 적힌 대상, 쉼표 누락 등) —
+          // 입력 코드가 목록에 있든 없든 늘 보인다. 목록에 없다고 "안전"으로 읽히는 것을 막는다.
+          var eg = (row.scope_uncoded_targets && row.scope_uncoded_targets.length)
+            ? "(예: " + row.scope_uncoded_targets.map(esc).join(" / ") + ")" : "";
+          html += '<p class="caution">위 코드 말고도 원문에 적힌 업종 전체' + eg + "가 배제 대상일 수 있습니다. " +
+            (code && !exactHit && !rangeHits.length
+              ? "입력하신 코드가 목록에 없어도 위 적용범위 원문을 확인하십시오.</p>"
+              : "위 적용범위 원문을 함께 확인하십시오.</p>");
+        }
+
         if (exactHit) {
           // 1) 개별 목록에 정확히 일치
-          html += isExclude
-            ? ('<p class="caution">입력하신 업종코드(' + esc(code) + ')가 위 제외 목록에 있습니다. ' +
-               "이 지역이라도 귀하의 업종은 지역기준 적용범위에서 제외될 수 있습니다. 원문과 직접 대조하십시오.</p>")
-            : ('<p class="caution">입력하신 업종코드(' + esc(code) + ')가 위 목록에 있습니다. ' +
-               "귀하의 업종이 이 지역의 배제 대상에 해당할 수 있습니다(원문 확인 필요).</p>");
+          if (isExclude && hasCond) {
+            // 면적·월세 조건이 있는 행: 코드만 떼어 "제외될 수 있다"고 하면 조건이 빠져 "나는 빠진다"로 읽힌다.
+            html += '<p class="caution">입력하신 업종코드(' + esc(code) + ')는 원문에 배제에서 빠지는 업종으로 적혀 있지만, ' +
+              "이 행에는 사업장 면적·월세 조건이 있습니다. 이 업종에 조건이 붙어 있다면 " +
+              "<strong>그 조건이 맞을 때만</strong> 빠지고, 맞지 않으면 배제 대상입니다. " +
+              "위 원문과 내 사업장을 직접 대조하십시오." + condText + "</p>";
+          } else if (hasProviso) {
+            html += '<p class="caution">입력하신 업종코드(' + esc(code) + ')가 위 목록에 있습니다. ' +
+              "귀하의 업종은 이 지역의 배제 대상입니다. " + provisoText + "</p>";
+          } else {
+            html += isExclude
+              ? ('<p class="caution">입력하신 업종코드(' + esc(code) + ')가 위 제외 목록에 있습니다. ' +
+                 "이 지역이라도 귀하의 업종은 지역기준 적용범위에서 제외될 수 있습니다. 원문과 직접 대조하십시오.</p>")
+              : ('<p class="caution">입력하신 업종코드(' + esc(code) + ')가 위 목록에 있습니다. ' +
+                 "귀하의 업종이 이 지역의 배제 대상에 해당할 수 있습니다(원문 확인 필요).</p>");
+          }
         } else if (rangeHits.length) {
           // 2) 개별 목록엔 없지만 범위 표기 안에 들어감 — 확정하지 않고 원문 확인으로 넘긴다.
           var rangeListStr = rangeHits.map(function (r) { return esc(r.raw); }).join(", ");
@@ -512,7 +556,9 @@
                '</strong> 안에 들어갑니다. 이 범위에 실제로 해당하는지는 확정할 수 없습니다 — 업종코드가 연속 숫자라고 해서 ' +
                '그 사이 코드가 전부 실재하거나 전부 이 배제 대상 범위에 해당한다는 보장이 없습니다. ' +
                '귀하의 업종이 배제 대상 범위에 들어갈 수 있습니다. 아래 적용범위 원문을 직접 확인하십시오.</p>');
-          if (row.has_area_condition || row.has_rent_condition) {
+          if (hasProviso) {
+            html += '<p class="caution">' + provisoText + "</p>";
+          } else if (hasCond) {
             html += '<p class="caution">이 행에는 <strong>사업장 면적·월세 조건</strong>도 함께 걸려 있습니다. 범위에 들어가더라도 그 조건까지 확인해야 합니다.</p>';
           }
         } else if (row.code_ranges && row.code_ranges.length) {
