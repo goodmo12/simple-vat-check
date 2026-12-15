@@ -88,19 +88,19 @@
   // ---------- 1. 공통 정보 채우기 ----------
   var metaOk = !!window.TF_META;
   document.getElementById("noticeLine").textContent = metaOk
-    ? (META.notice_no || "고시번호 미상") + " · 시행일 " + (META.effective_date || "미상")
+    ? (META.notice_no || "고시번호 미상") + " | 시행일 " + (META.effective_date || "미상")
     : "고시 정보를 불러오지 못했습니다";
 
   document.getElementById("sourceLine").textContent = metaOk
-    ? "출처: " + (META.notice_no || "") + " (시행일 " + (META.effective_date || "") + "). " +
-      "이 페이지는 고시 원문을 요약·정리한 참고 자료이며 법적 효력은 원문 고시에 있습니다."
-    : "이 페이지는 고시 원문을 요약·정리한 참고 자료이며 법적 효력은 원문 고시에 있습니다.";
+    ? "출처: " + (META.notice_no || "") + "(시행일 " + (META.effective_date || "") + "). " +
+      "고시 원문을 요약해 정리한 참고 자료이며 법적 효력은 원문 고시에 있습니다."
+    : "고시 원문을 요약해 정리한 참고 자료이며 법적 효력은 원문 고시에 있습니다.";
 
   var art7 = document.getElementById("article7Text");
-  if (art7) art7.textContent = (META.articles && META.articles["제7조"]) || "원문을 불러오지 못했습니다. 페이지를 새로고침해 주세요.";
+  if (art7) art7.textContent = (META.articles && META.articles["제7조"]) || "원문을 불러오지 못했습니다. 새로고침해 주세요.";
 
   var art6 = document.getElementById("article6Text");
-  if (art6) art6.textContent = (META.articles && META.articles["제6조"]) || "원문을 불러오지 못했습니다. 페이지를 새로고침해 주세요.";
+  if (art6) art6.textContent = (META.articles && META.articles["제6조"]) || "원문을 불러오지 못했습니다. 새로고침해 주세요.";
 
   var excList = document.getElementById("exceptionList");
   if (excList && Array.isArray(META.jiyeok_exceptions)) {
@@ -111,7 +111,7 @@
     });
   } else if (excList) {
     var liNo = document.createElement("li");
-    liNo.textContent = "예외 내용을 불러오지 못했습니다. 페이지를 새로고침해 주세요.";
+    liNo.textContent = "예외 내용을 불러오지 못했습니다. 새로고침해 주세요.";
     excList.appendChild(liNo);
   }
 
@@ -187,8 +187,8 @@
   // 자료가 안 온 탭 안내(입력칸을 숨기고 쉬운 말로). 되는 탭이 있으면 처음 화면은 그 탭으로.
   function markUnavailable(noticeId, hideId, otherReady, otherName, what) {
     var n = document.getElementById(noticeId);
-    n.textContent = "이 탭에 필요한 " + what + " 자료를 불러오지 못해 지금은 쓸 수 없습니다. 페이지를 새로고침해 주세요." +
-      (otherReady ? " " + otherName + "번 탭은 그대로 쓰실 수 있습니다." : "");
+    n.textContent = "이 탭에 필요한 " + what + " 자료를 불러오지 못해 쓸 수 없습니다. 새로고침해 주세요." +
+      (otherReady ? " " + otherName + "번 탭은 그대로 쓸 수 있습니다." : "");
     n.hidden = false;
     document.getElementById(hideId).hidden = true;
   }
@@ -296,11 +296,11 @@
     if (matches.length === 0) {
       out.appendChild(el(
         '<div class="result-msg">' +
-        '"' + esc(query.trim()) + '" 은(는) <strong>배제업종 목록(127건)</strong>에서 찾을 수 없습니다.<br>' +
-        '이는 "그런 업종이 없다"는 뜻이 아니라 <strong>이 목록에 없다</strong>는 뜻입니다. ' +
-        '정확한 업종·업태·코드는 <a href="https://hometax.go.kr" target="_blank" rel="noopener">홈택스 업종코드 조회</a>에서 확인하십시오.<br>' +
-        '법령(부가가치세법 시행령)으로 따로 간이과세에서 배제되는 업종은 이 도구가 확인하지 않습니다. 이 목록에 없더라도 간이과세가 가능하다는 뜻이 아니니, 관할 세무서에 확인하십시오.<br>' +
-        "혹시 건물명·지역명을 찾으시나요? ②번 탭에서 검색하십시오." +
+        '"' + esc(query.trim()) + '" 검색: <strong>배제업종 목록(127건)</strong>에서 찾을 수 없습니다.<br>' +
+        '정확한 업종, 업태, 코드는 <a href="https://hometax.go.kr" target="_blank" rel="noopener">홈택스 업종코드 조회</a>에서 확인하십시오.<br>' +
+        '법령(부가가치세법 시행령)으로 따로 간이과세에서 배제되는 업종은 이 도구가 확인하지 않으므로, 목록에 없어도 간이과세가 가능하다는 뜻은 아닙니다. 관할 세무서에 확인하십시오.<br>' +
+        "건물명이나 지역명이면 ②번 탭에서 검색하십시오.<br>" +
+        "사업장을 옮기거나 업종을 더하거나 고시가 바뀌면 다시 확인하십시오." +
         "</div>"
       ));
       return;
@@ -315,32 +315,32 @@
     // 그대로 보여주되 확정 문구만 조건부로 바꾼다.
     var matchCount = matches.length;
     var manyHint = matchCount > 20
-      ? " 검색어가 짧아 결과가 많습니다. 업종명을 더 구체적으로 입력해 보십시오."
+      ? " 결과가 많으니 업종명을 더 구체적으로 입력해 보십시오."
       : "";
     var verdictHtml;
     if (regionQ === null) {
-      verdictHtml = '<div class="verdict verdict-pending">지역을 선택하지 않아 최종 판정을 보류합니다. 아래는 종목 매칭 결과만 보여드립니다.</div>';
+      verdictHtml = '<div class="verdict verdict-pending">지역을 선택하지 않아 판정을 보류합니다. 아래는 검색어가 들어간 업종만 보여 드립니다.</div>';
     } else if (matchCount >= 2) {
       if (regionQ === true) {
         verdictHtml =
           '<div class="verdict verdict-pending">검색 결과가 ' + matchCount + '건입니다. ' +
-          '<strong>귀하의 업종이 아래 목록에 있는지 먼저 확인하십시오.</strong> 해당하는 업종이 있다면, ' +
-          "선택하신 지역이 종목기준 적용 지역에 해당하여 종목기준 배제 대상일 수 있습니다." + manyHint + "</div>";
+          '<strong>귀하의 업종이 아래 목록에 있는지 먼저 확인하십시오.</strong> 있다면 ' +
+          "선택하신 지역이 종목기준 적용 지역이라 종목기준 배제 대상일 수 있습니다." + manyHint + "</div>";
       } else {
         verdictHtml =
           '<div class="verdict verdict-pending">검색 결과가 ' + matchCount + '건입니다. ' +
           '<strong>귀하의 업종이 아래 목록에 있는지 먼저 확인하십시오.</strong> 선택하신 지역은 종목기준 적용 지역' +
-          "(서울특별시 / 광역시 읍·면 제외 / 수도권 17개 시 읍·면 제외)에 해당하지 않아, " +
-          "해당하는 업종이 있더라도 종목기준으로는 배제되지 않습니다." + manyHint + "</div>";
+          "(서울특별시, 읍·면을 뺀 광역시와 수도권 17개 시)이 아니라서, " +
+          "해당 업종이 있어도 종목기준으로는 배제되지 않습니다." + manyHint + "</div>";
       }
     } else if (regionQ === true) {
       verdictHtml =
-        '<div class="verdict verdict-excluded">매칭된 업종이 배제업종 목록에 있고, 선택하신 지역이 종목기준 적용 지역에 해당하여 ' +
+        '<div class="verdict verdict-excluded">아래 업종이 배제업종 목록에 있고, 선택하신 지역이 종목기준 적용 지역이라 ' +
         '<strong>종목기준 배제 대상에 해당할 수 있습니다.</strong></div>';
     } else {
       verdictHtml =
-        '<div class="verdict verdict-not-excluded">매칭된 업종이 배제업종 목록에는 있으나, 선택하신 지역은 종목기준 적용 지역' +
-        '(서울특별시 / 광역시 읍·면 제외 / 수도권 17개 시 읍·면 제외)에 해당하지 않아 ' +
+        '<div class="verdict verdict-not-excluded">아래 업종이 배제업종 목록에는 있으나, 선택하신 지역은 종목기준 적용 지역' +
+        '(서울특별시, 읍·면을 뺀 광역시와 수도권 17개 시)이 아니라서 ' +
         '<strong>종목기준으로는 배제되지 않습니다.</strong></div>';
     }
     // 코드처럼 숫자와 공백뿐이면 공백을 뺀 꼴로 보인다(「552 107」과 「552107」은 같은 검색)
@@ -351,16 +351,16 @@
     var list = document.createElement("div");
     matches.forEach(function (row) {
       list.appendChild(el(
-        '<div class="card"><h3>' + esc(row["업태"]) + " · " + esc(fixSpacedHangul(row["종목"])) + '</h3>' +
+        '<div class="card"><h3>' + esc(row["업태"]) + " | " + esc(fixSpacedHangul(row["종목"])) + '</h3>' +
         '<div class="code">업종코드: ' + esc(row.code) + "</div></div>"
       ));
     });
     out.appendChild(list);
 
     out.appendChild(el(
-      '<p class="caution">※ 이 결과는 종목기준(제4조) 단독 판정입니다. 아래 지역기준 검색 결과와 합쳐서 ' +
-      "하나의 최종 결론으로 보지 마십시오 — 제6조 적용순위 해석이 확정되어 있지 않습니다. " +
-      '자세한 내용은 하단 "제6조" 안내를 참고하십시오.</p>'
+      '<p class="caution">※ 종목기준(제4조)만 본 결과입니다. 지역기준(②번 탭) 결과와 합쳐서 ' +
+      "하나의 최종 결론으로 보지 마십시오. 제6조 적용순위 해석이 확정되어 있지 않습니다 " +
+      "(하단 '제6조' 안내 참고). 사업장을 옮기거나 업종을 더하거나 고시가 바뀌면 다시 확인하십시오.</p>"
     ));
   }
 
@@ -440,7 +440,7 @@
     }
     trackUse(TFA.EVENTS.pickOffice);
     var rows = JIYEOK.filter(function (r) { return r.regional_office === office && r.tax_office === tax; });
-    renderTier2Rows(rows, { office: true, emptyMsg: "해당 세무서의 지역기준 데이터가 없습니다." });
+    renderTier2Rows(rows, { office: true, emptyMsg: "이 세무서의 지역기준 목록이 없습니다." });
     showResult(document.getElementById("tier2Result"), true, taxOfficeSelect); // 세무서 목록은 화살표로 훑을 수 있게 초점은 목록에 둔다
   });
 
@@ -471,9 +471,10 @@
     });
     renderTier2Rows(rows, {
       emptyMsg:
-        '"' + esc(query.trim()) + '" 이(가) 포함된 건물명·지역명을 고시 별표 4 지역기준 목록에서 찾을 수 없습니다. ' +
-        "다른 표기(예: 동 이름, 상가명 축약형)로 다시 검색해 보십시오.<br>" +
-        "혹시 업종을 찾으시나요? ①번 탭에서 검색하십시오."
+        '"' + esc(query.trim()) + '" 검색: 고시 별표 4 지역기준 목록에서 찾을 수 없습니다. 간이과세가 된다는 뜻은 아닙니다. ' +
+        "구 이름과 번지를 빼고 동 이름이나 줄인 상가명으로 다시 검색해 보십시오.<br>" +
+        "업종이면 ①번 탭에서 검색하십시오.<br>" +
+        "사업장을 옮기거나 업종을 더하거나 고시가 바뀌면 다시 확인하십시오."
     });
     showResult(out);
   });
@@ -566,31 +567,30 @@
     var kindCount = {};
     infos.forEach(function (x) { var l = KIND_LABEL[x.kind]; kindCount[l] = (kindCount[l] || 0) + 1; });
     var parts = [];
-    if (hitCount) parts.push("입력하신 업종코드가 걸린 곳 " + hitCount + "건");
-    if (partialOutCount) parts.push("입력하신 업종코드가 목록에 없어도 배제일 수 있는 곳 " + partialOutCount + "건");
-    if (outHitCount) parts.push("입력하신 업종코드가 제외 목록에 없는 곳 " + outHitCount + "건(원문 확인)");
-    if (exHitCount) parts.push("입력하신 업종코드가 제외 목록에 있는 곳 " + exHitCount + "건" + (exCondCount ? "(그 가운데 면적·월세 조건 확인 필요 " + exCondCount + "건)" : ""));
+    if (hitCount) parts.push("내 업종코드가 걸린 곳 " + hitCount + "건");
+    if (partialOutCount) parts.push("내 업종코드가 목록에 없어도 배제일 수 있는 곳 " + partialOutCount + "건");
+    if (outHitCount) parts.push("내 업종코드가 제외 목록에 없는 곳 " + outHitCount + "건(원문 확인)");
+    if (exHitCount) parts.push("내 업종코드가 제외 목록에 있는 곳 " + exHitCount + "건" + (exCondCount ? "(그중 면적이나 월세 조건 확인 필요 " + exCondCount + "건)" : ""));
     KIND_ORDER.forEach(function (k) {
       var l = KIND_LABEL[k];
       if (kindCount[l]) { parts.push(l + " " + kindCount[l] + "건"); delete kindCount[l]; }
     });
-    out.appendChild(el('<h3 class="result-title">검색 결과 ' + rows.length + "건 — " + parts.join(" · ") + "</h3>"));
+    out.appendChild(el('<h3 class="result-title">검색 결과 ' + rows.length + "건: " + parts.join(" | ") + "</h3>"));
     // 결과가 20건을 넘으면 검색어를 좁히라고 안내한다(① 탭의 「결과가 많습니다」와 같은 방식). 결과·카드는 하나도 숨기지 않는다.
     if (rows.length > MANY_RESULTS) {
       out.appendChild(el('<p class="result-msg many-note">검색 결과가 많습니다(' + rows.length + "건). " +
-        (tier2FromOffice ? "이 세무서의 곳이 많으니, 건물명·동 이름 검색으로 좁혀 보십시오." : "건물명·동 이름을 더 구체적으로 입력해 보십시오.") + "</p>"));
+        (tier2FromOffice ? "건물명이나 동 이름 검색으로 좁혀 보십시오." : "건물명이나 동 이름을 더 구체적으로 입력해 보십시오.") + "</p>"));
     }
 
     var myCodeRaw = myCodeInput.value.trim();
     if (myCodeRaw && !code) {
-      out.appendChild(el('<div class="result-msg">업종코드는 숫자 6자리로 입력하시면 제외업종 대조가 가능합니다.</div>'));
+      out.appendChild(el('<div class="result-msg">업종코드는 숫자 6자리로 입력해야 제외 업종과 대조됩니다.</div>'));
     }
 
     // 카드마다 되풀이되던 주의 글은 결과 위에 한 번만
     out.appendChild(el(
-      '<p class="caution shared-caution">※ 각 카드의 이름 목록과 소재지 목록은 따로 표시됩니다. ' +
-      "원문 표의 줄바꿈 구조상 이름과 소재지가 순서대로 1:1 대응하지 않을 수 있어, " +
-      "억지로 짝을 지어 보여드리지 않습니다. 정확한 대응은 각 카드의 적용범위 원문과 고시 별표 4를 직접 확인하십시오.</p>"
+      '<p class="caution shared-caution">※ 이름 목록과 소재지 목록은 서로 짝이 맞지 않을 수 있어 따로 보여 드립니다. ' +
+      "어느 이름이 어느 소재지인지는 고시 별표 4로 확인하십시오.</p>"
     ));
 
     var hiddenCards = [];
@@ -614,10 +614,10 @@
         badges += '<span class="badge err">원문 확인 필요</span>';
       }
       if (row.names_addresses_count_mismatch) {
-        badges += '<span class="badge warn">이름·소재지 순서 불일치 가능</span>';
+        badges += '<span class="badge warn">이름과 소재지 짝이 안 맞을 수 있음</span>';
       }
       if (row.has_area_condition || row.has_rent_condition) {
-        badges += '<span class="badge warn">면적·월세 조건부 지역</span>';
+        badges += '<span class="badge warn">면적이나 월세 조건 있음</span>';
       }
 
       var namesHtml = (row.names || []).filter(function (n) { return n && n.trim(); })
@@ -626,17 +626,17 @@
         .map(function (a) { return "<li>" + esc(a.trim()) + "</li>"; }).join("");
 
       var html =
-        '<h3>' + esc(row.regional_office) + " · " + esc(row.tax_office) +
+        '<h3>' + esc(row.regional_office) + " | " + esc(row.tax_office) +
         ' <span class="badge no">' + esc(row.category) + "</span></h3>" +
         '<div>' + badges + "</div>";
 
       if (row.row_parse_ok === false) {
         html +=
-          '<p class="caution">이 행은 고시 원문을 읽어 옮기는 과정이 불완전했습니다. ' +
-          "아래 내용을 참고용으로만 보시고, 반드시 고시 별표 4 원문을 직접 대조하십시오.</p>";
+          '<p class="caution">이곳은 원문을 옮기는 과정이 불완전했습니다. ' +
+          "참고로만 보고, 반드시 고시 별표 4 원문과 직접 대조하십시오.</p>";
       }
 
-      var listsHtml = "<p><strong>이름 목록</strong> (건물·상가·동 이름 등)</p>" +
+      var listsHtml = "<p><strong>이름 목록</strong></p>" +
         (namesHtml ? '<ul class="list-inline">' + namesHtml + "</ul>" : "<p>(이름 목록 없음)</p>") +
         "<p><strong>소재지 목록</strong></p>" +
         (addrHtml ? '<ul class="list-inline">' + addrHtml + "</ul>" : "<p>(소재지 목록 없음)</p>");
@@ -650,7 +650,7 @@
         };
         var where = oneLine("이름", nameList) + oneLine("소재지", addrList);
         if (where) html += '<p class="card-where">' + where + "</p>";
-        html += '<details class="card-lists"><summary>이름·소재지 목록 자세히(이름 ' + nameList.length + " · 소재지 " + addrList.length + ")</summary>" + listsHtml + "</details>";
+        html += '<details class="card-lists"><summary>이름과 소재지 자세히</summary>' + listsHtml + "</details>";
       } else {
         html += listsHtml;
       }
@@ -663,7 +663,7 @@
       var hasAreaRent = !!(row.has_area_condition || row.has_rent_condition);
       var conclFirst = jk.kind === "all" || jk.kind === "area";
       var areaHtml = "", areaAfter = "";
-      var AREA_NOTE = "아래 면적·월세 칸은 판정에 쓰이지 않습니다. 원문의 면적·월세 조건과 내 값을 직접 비교하십시오.";
+      var AREA_NOTE = "아래 면적, 월세 칸은 판정에 쓰이지 않습니다. 원문 조건과 직접 비교하십시오.";
       if (hasAreaRent) {
         var fid = "areaRent_" + idx + "_" + Math.random().toString(36).slice(2, 7);
         var fieldRow =
@@ -675,9 +675,8 @@
           areaAfter = '<p class="area-note" data-role="areaRentStatus">' + AREA_NOTE + "</p>" + fieldRow;
         } else {
           areaHtml = fieldRow +
-            '<p class="caution" data-role="areaRentStatus">확인 필요 — 면적·월세를 입력하지 않으면 판정을 확정할 수 없습니다. ' +
-            "위 적용범위 원문에 있는 면적·월세 조건과 입력값을 직접 대조하십시오. " +
-            "이 도구는 원문이 자유 서술 형식이라 조건을 자동으로 계산하지 않습니다.</p>";
+            '<p class="caution" data-role="areaRentStatus">확인 필요: 이 도구는 면적이나 월세 조건을 계산하지 않습니다. ' +
+            "위 원문의 조건과 직접 대조하십시오.</p>";
         }
       }
       html += areaHtml;
@@ -691,11 +690,11 @@
         var areaM = jk.areaM;
         if (jk.kind === "all") {
           html +=
-            '<p class="caution">이 곳은 고시 원문에 「전사업자」(이 소재지의 모든 사업자)라고만 적혀 있어, ' +
+            '<p class="caution">이곳은 원문이 "전사업자"(모든 사업자)뿐이라 ' +
             "업종과 상관없이 지역기준 간이과세 배제 대상에 해당할 수 있습니다. 관할 세무서에 확인해 보십시오.</p>";
         } else if (jk.kind === "area") {
           html +=
-            '<p class="caution">이 곳은 고시 원문에 「' + esc(quoted) + "」라고 적혀 있어, " +
+            '<p class="caution">이곳은 원문이 "' + esc(quoted) + '"라서 ' +
             "사업장 면적(공용면적 포함)이 " + esc(areaM[1]) + "㎡ " + esc(areaM[2]) + "이면 업종과 상관없이 지역기준 간이과세 배제 대상에 해당할 수 있습니다. " +
             "관할 세무서에 확인해 보십시오.</p>";
         } else if (!quoted) {
@@ -703,14 +702,14 @@
             '<p class="caution">원문에 이 곳의 적용범위가 비어 있습니다. 배제 대상인지 관할 세무서에 확인해 보십시오.</p>';
         } else {
           html +=
-            '<p class="caution">적용범위의 업종 조건을 자동 판별하지 못했습니다. 위 적용범위 원문을 직접 확인하십시오.</p>';
+            '<p class="caution">업종 조건을 자동 판별하지 못했습니다. 위 원문을 직접 확인하십시오.</p>';
         }
       } else {
         var isExclude = polarity === "exclude";
         var hasCond = row.has_area_condition || row.has_rent_condition;
         var codeList = isExclude ? row.excluded_codes : row.included_codes;
         var listLabel = isExclude
-          ? (hasCond ? "배제에서 빠지는 업종코드(원문 기준, 면적·월세 조건이 붙을 수 있음)" : "이 지역 적용범위에서 제외되는 업종코드")
+          ? (hasCond ? "배제에서 빠지는 업종코드(원문 기준, 면적이나 월세 조건이 붙을 수 있음)" : "이 지역 적용범위에서 제외되는 업종코드")
           : "이 지역에서 배제 대상이 되는 업종코드";
 
         // 범위 표기(예: "552101∼552104")를 개별 코드로 전개하지 않고, 사용자가 입력한 코드가
@@ -737,7 +736,7 @@
             var k = c.replace(/\s/g, ""); if (condSeen[k]) return false; condSeen[k] = 1; return true;
           });
         var condText = condList.length
-          ? " 이 행 원문에 나오는 면적·월세 숫자(다른 업종 것이 섞여 있을 수 있음): " + condList.map(esc).join(", ") + "."
+          ? " 원문의 면적이나 월세 숫자(다른 업종 것이 섞여 있을 수 있음): " + condList.map(esc).join(", ") + "."
           : "";
 
         // 짧은 카드에서는 긴 코드 목록(7개 넘는 코드·3개 넘는 범위)만 「자세히」 안으로. 경고 글은 접지 않는다.
@@ -757,8 +756,8 @@
             ? "(예: " + row.scope_uncoded_targets.map(esc).join(" / ") + ")" : "";
           html += '<p class="caution">위 코드 말고도 원문에 적힌 업종 전체' + eg + "가 배제 대상일 수 있습니다. " +
             (code && !exactHit && !rangeHits.length
-              ? "입력하신 코드가 목록에 없어도 위 적용범위 원문을 확인하십시오.</p>"
-              : "위 적용범위 원문을 함께 확인하십시오.</p>");
+              ? "코드가 목록에 없어도 위 원문을 확인하십시오.</p>"
+              : "위 원문을 함께 확인하십시오.</p>");
         }
 
         if (exactHit) {
@@ -766,7 +765,7 @@
           if (isExclude && hasCond) {
             // 면적·월세 조건이 있는 행: 코드만 떼어 "제외될 수 있다"고 하면 조건이 빠져 "나는 빠진다"로 읽힌다.
             html += '<p class="caution">입력하신 업종코드(' + esc(code) + ')는 원문에 배제에서 빠지는 업종으로 적혀 있지만, ' +
-              "이 행에는 사업장 면적·월세 조건이 있습니다. 이 업종에 조건이 붙어 있다면 " +
+              "사업장 면적이나 월세 조건이 있습니다. 조건이 붙은 업종이면 " +
               "<strong>그 조건이 맞을 때만</strong> 빠지고, 맞지 않으면 배제 대상입니다. " +
               "위 원문과 내 사업장을 직접 대조하십시오." + condText + "</p>";
           } else if (hasProviso) {
@@ -784,23 +783,22 @@
           var rangeListStr = rangeHits.map(function (r) { return esc(r.raw); }).join(", ");
           html += isExclude
             ? ('<p class="caution">입력하신 업종코드(' + esc(code) + ')가 범위 표기 <strong>' + rangeListStr +
-               '</strong> 안에 들어갑니다. 이 범위에 실제로 해당하는지는 확정할 수 없습니다 — 업종코드가 연속 숫자라고 해서 ' +
-               '그 사이 코드가 전부 실재하거나 전부 이 제외 범위에 해당한다는 보장이 없습니다. ' +
-               '이 지역이라도 귀하의 업종이 제외 범위에 들어갈 수 있습니다. 아래 적용범위 원문을 직접 확인하십시오.</p>')
+               '</strong> 안에 들어갑니다. 그 사이 코드가 모두 해당한다는 보장은 없어 확정할 수 없습니다. ' +
+               '이 지역이라도 귀하의 업종이 제외 범위에 들어갈 수 있으니 위 원문을 직접 확인하십시오.</p>')
             : ('<p class="caution">입력하신 업종코드(' + esc(code) + ')가 범위 표기 <strong>' + rangeListStr +
-               '</strong> 안에 들어갑니다. 이 범위에 실제로 해당하는지는 확정할 수 없습니다 — 업종코드가 연속 숫자라고 해서 ' +
-               '그 사이 코드가 전부 실재하거나 전부 이 배제 대상 범위에 해당한다는 보장이 없습니다. ' +
-               '귀하의 업종이 배제 대상 범위에 들어갈 수 있습니다. 아래 적용범위 원문을 직접 확인하십시오.</p>');
+               '</strong> 안에 들어갑니다. 그 사이 코드가 모두 해당한다는 보장은 없어 확정할 수 없습니다. ' +
+               '귀하의 업종이 배제 대상 범위에 들어갈 수 있으니 위 원문을 직접 확인하십시오.</p>');
           if (hasProviso) {
             html += '<p class="caution">' + provisoText + "</p>";
           } else if (hasCond) {
-            html += '<p class="caution">이 행에는 <strong>사업장 면적·월세 조건</strong>도 함께 걸려 있습니다. 범위에 들어가더라도 그 조건까지 확인해야 합니다.</p>';
+            html += '<p class="caution"><strong>사업장 면적이나 월세 조건</strong>도 걸려 있어, 범위에 들어가더라도 그 조건까지 확인해야 합니다.</p>';
           }
         } else if (info.outHit) {
           // 2-1) 제외 목록 행인데 입력 코드가 목록에도 범위에도 없음(지휘자 결정 B) — 「목록에 없다 = 안전」으로 읽히지 않게.
           // 범위 표기가 있는 행은 「자동 대조되지 않을 수 있습니다」를 같은 상자 뒤에 붙여 한 상자로(서로 반대로 읽히지 않게, 새 글이 먼저).
           html += '<p class="caution">입력하신 업종코드(' + esc(code) + ')는 위 제외 목록에 없습니다. ' +
-            "이 곳은 원문에 적힌 업종 가운데 제외 목록에 든 것만 빠지므로, 위 적용범위 원문에 귀하의 업종이 들어가면 배제 대상에 해당할 수 있습니다. " +
+            '위 원문에 "전사업자"(모든 사업자)가 앞에 업종 이름 없이 적혀 있거나 귀하의 업종이 대상으로 적혀 있으면, 배제 대상에 해당할 수 있습니다. ' +
+            "업종을 가리지 않는 면적이나 월세 조건이 원문에 있으면, 작은 가게는 빠질 수 있습니다. " +
             "관할 세무서에 확인해 보십시오." +
             (row.code_ranges && row.code_ranges.length ? " 범위로 지정된 코드가 있어 자동 대조되지 않을 수 있습니다. 원문을 확인하십시오." : "") + "</p>";
         } else if (row.code_ranges && row.code_ranges.length) {
@@ -819,19 +817,19 @@
         var rentEl = card.querySelector('[data-role="rent"]');
         var updateStatus = function () {
           var typed = areaEl.value.trim() || rentEl.value.trim();
-          var mine = "입력하신 값(면적 " + (areaEl.value || "미입력") + "㎡, 월세 " + (rentEl.value || "미입력") + "만원)";
+          var mine = "입력값(면적 " + (areaEl.value || "미입력") + "㎡, 월세 " + (rentEl.value || "미입력") + "만원)";
           if (conclFirst) {
             statusEl.textContent = typed
-              ? mine + "은 판정에 쓰이지 않습니다. 원문의 면적·월세 조건과 내 값을 직접 비교하십시오."
+              ? mine + "은 판정에 쓰이지 않습니다. 원문 조건과 직접 비교하십시오."
               : AREA_NOTE;
           } else if (typed) {
             statusEl.textContent =
-              "확인 필요 — " + mine + "을 위 적용범위 원문과 직접 대조하십시오. " +
-              "이 도구는 자유 서술 형식 원문을 자동으로 판정하지 않습니다.";
+              "확인 필요: " + mine + "을 위 원문과 직접 대조하십시오. " +
+              "이 도구는 판정하지 않습니다.";
           } else {
             statusEl.textContent =
-              "확인 필요 — 면적·월세를 입력하지 않으면 판정을 확정할 수 없습니다. " +
-              "위 적용범위 원문에 있는 면적·월세 조건과 입력값을 직접 대조하십시오.";
+              "확인 필요: 이 도구는 면적이나 월세 조건을 계산하지 않습니다. " +
+              "위 원문의 조건과 직접 대조하십시오.";
           }
         };
         areaEl.addEventListener("input", updateStatus);
@@ -854,9 +852,9 @@
     }
 
     out.appendChild(el(
-      '<p class="caution">※ 이 결과는 지역기준(제5조) 단독 판정입니다. 상단 ①번 종목기준 결과와 합쳐서 ' +
-      '하나의 최종 결론으로 보지 마십시오. 제5조 예외 4종에 해당하는 사업자는 지역기준에도 불구하고 ' +
-      "간이과세가 적용될 수 있습니다 — 하단 안내를 확인하십시오.</p>"
+      '<p class="caution">※ 지역기준(제5조)만 본 결과입니다. ①번 종목기준 결과와 합쳐서 ' +
+      '하나의 최종 결론으로 보지 마십시오. 제5조 예외 4종에 해당하는 사업자는 ' +
+      "지역기준에 걸려도 간이과세가 적용될 수 있으니 하단 안내를 확인하십시오. 사업장을 옮기거나 업종을 더하거나 고시가 바뀌면 다시 확인하십시오.</p>"
     ));
   }
 })();
